@@ -1,13 +1,13 @@
 import "./AboutMe.css";
-import profilePhoto1 from './assets/profile-photo-1.jpeg'; 
+import profilePhoto2 from './assets/profile-photo-2.jpeg'; 
 
 
 function AboutMe() {
 
     return (
         <div className="about-me">
-            <div className="profile-photo-1-wrapper">
-                <img src={profilePhoto1} alt="photo of Dan Beck" className='profile-photo-1'/>
+            <div className="profile-photo-2-wrapper">
+                <img src={profilePhoto2} alt="photo of Dan Beck" className='profile-photo-2'/>
                 <h1>Daniel Beck</h1>
             </div> 
             <div className="about-me-card">
